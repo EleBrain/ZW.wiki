@@ -1,0 +1,35 @@
+# Luaファイルから呼び出せる関数一覧
+
+## Class ZW
+* int GetFieldMaxX() 
+* int GetFieldMaxY() 
+* int GetOrderNumber() 
+* PowerEntity GetPower(int number) 
+* List<IPowerBase> GetPowers() 
+* UnitEntity GetUnit(int x, int y) 
+* UnitEntity GetSelectUnit() 
+* Point GetSelectPoint() 
+* UnitEntity GetUnitBP(int index) 
+* void DeleteUnit(int x, int y) 
+* void PointChange(int x1, int y1, int x2, int y2) 
+* void SummonUnit(int x, int y, int index, int ownerIndex) 
+* void AbilityChange(int x, int y, string abilityName, int value) 
+* int Make(UnitEntity unit) 
+* void MessageShow(string text) 
+* void TurnEnd() 
+* void PowerLose(int powerIndex) 
+* void GameEnd() 
+	
+	
+## Class ZE
+* void Wait(int waitTime) 
+* string MakeImage(string id, string imageName, string canvasType, int startTime, int endTime) 
+* string MakeText(string id, string message, string canvasType, int startTime, int endTime) 
+* void MoveEffect(string id, int x, int y, int startTime, int endTime) 
+* void ColorChangeText(string id, string colorStr, int startTime, int endTime) 
+* void ColorChangeImage(string id, string colorStr, int startTime, int endTime) 
+* void SizeChange(string id, int width, int height, int startTime, int endTime) 
+* void FontSizeChange(string id, int fontSize, int startTime) 
+* void InvisibleUnit(int x, int y, int startTime, int endTime) 
+* void InvisibleUnitAll(int startTime, int endTime) 
+* void SoundPlay(string soundName, int startTime) 
