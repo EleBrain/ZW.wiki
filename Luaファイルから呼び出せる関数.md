@@ -19,10 +19,13 @@
 * void TurnEnd() 
 * void PowerLose(int powerIndex) 
 * void GameEnd() 
-	
+* int Random(int min, int max)
+
 	
 ## Class ZE
 * void Wait(int waitTime) 
+* void ClickSkip(int startTime, int skipAfterTime)
+* void WaitClick(int stopTime)
 * string MakeImage(string id, string imageName, string canvasType, int startTime, int endTime) 
 * string MakeText(string id, string message, string canvasType, int startTime, int endTime) 
 * void MoveEffect(string id, int x, int y, int startTime, int endTime) 
